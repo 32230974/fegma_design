@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-sheba - Find Your Favourite Doctor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#">
+                <span class="logo-accent">E-</span>sheba
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav" aria-label="Main navigation">
+                <a class="nav-link is-active" href="#">Home</a>
+                <a class="nav-link" href="#">About</a>
+                <a class="nav-link" href="#">Application</a>
+                <a class="nav-link" href="#">History</a>
+            </nav>
+
+            <div class="auth">
+                <a class="btn btn-ghost" href="#">Log in</a>
+                <a class="btn btn-primary" href="#">Sign up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Find & Search <span class="highlight-yellow">Your</span><br>
+                    <span class="highlight-blue">Favourite</span> Doctor
+                </h1>
+                <p class="hero-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>Sem velit viverra amet
+                    faucibus.</p>
+
+                <div class="search-box">
+                    <div class="search-field">
+                        <i class="fa-solid fa-user-doctor"></i>
+                        <select class="search-select" id="doctor-select">
+                            <option value="">Select Doctor's Name</option>
+                            <option value="dr-ahmed">Dr. Ahmed Hassan</option>
+                            <option value="dr-fatima">Dr. Fatima Khan</option>
+                            <option value="dr-mohammed">Dr. Mohammed Ali</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="search-field">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <select class="search-select" id="location-select">
+                            <option value="">Location</option>
+                            <option value="dhaka">Dhaka</option>
+                            <option value="chittagong">Chittagong</option>
+                            <option value="sylhet">Sylhet</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <button class="search-btn">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="hero-bg-circle"></div>
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500&h=600&fit=crop"
+                    alt="Doctor">
+
+                <!-- Floating name tags -->
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="stats-bar">
+        <div class="container stats-inner">
+            <div class="stat-item">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Online Support</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">Doctors</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number">1M+</span>
+                <span class="stat-label">Active Patients</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONSULTING SPECIALISTS -->
+    <section class="specialists">
+        <div class="container">
+            <h2 class="section-title">Our Consulting Specialists</h2>
+
+            <div class="specialists-grid">
+                <div class="specialist-card">
+                    <div class="specialist-icon">
+                        <i class="fa-solid fa-virus-covid"></i>
+                    </div>
+                    <h3>Covid-19 Test</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+                </div>
+
+                <div class="specialist-card active">
+                    <div class="specialist-icon">
+                        <i class="fa-solid fa-lungs"></i>
+                    </div>
+                    <h3>Heart Lungs</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+                </div>
+
+                <div class="specialist-card">
+                    <div class="specialist-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3>Suppliment</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+                </div>
+
+                <div class="specialist-card">
+                    <div class="specialist-icon">
+                        <i class="fa-solid fa-head-side-virus"></i>
+                    </div>
+                    <h3>Mental Health</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-choose">
+        <div class="container why-choose-inner">
+            <div class="why-image">
+                <img src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=500&h=400&fit=crop" alt="Surgery">
+            </div>
+            <div class="why-content">
+                <h2>Why You Choose Us?</h2>
+                <ul class="check-list">
+                    <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                    <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                    <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                    <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                    <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                </ul>
+                <a href="#" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="container testimonials-inner">
+            <div class="testimonials-left">
+                <h2>What <span class="text-blue">Our Member's</span><br>Saying About Us</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>Sem velit viverra amet faucibus.</p>
+                <div class="reviewers">
+                    <div class="reviewer-avatars">
+                        <img src="https://i.pravatar.cc/40?img=1" alt="Reviewer">
+                        <img src="https://i.pravatar.cc/40?img=2" alt="Reviewer">
+                        <img src="https://i.pravatar.cc/40?img=3" alt="Reviewer">
+                        <img src="https://i.pravatar.cc/40?img=4" alt="Reviewer">
+                        <img src="https://i.pravatar.cc/40?img=5" alt="Reviewer">
+                    </div>
+                    <span class="review-count">100+ Reviews</span>
+                </div>
+            </div>
+            <div class="testimonials-right">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://i.pravatar.cc/50?img=10" alt="Jane Cooper">
+                        <div class="testimonial-info">
+                            <h4>Jane Cooper</h4>
+                            <span>12/4/17</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus. Lorem
+                        ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus. Lorem ipsum
+                        dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FUTURE OF QUALITY HEALTH -->
+    <section class="quality-health">
+        <div class="container quality-inner">
+            <div class="quality-content">
+                <h2>The Future<br>of <span class="text-blue">Quality Health</span></h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nec risus feugiat lectus risus sed
+                    ullamcorper. Auctor semper fermentum volutpat integer vel. In rhoncus elementum nunc, malesuada mi
+                    sed. Nibh est sit lobortis id semper.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nec risus feugiat lectus risus sed
+                    ullamcorper. Auctor semper fermentum volutpat integer vel. In rhoncus elementum nunc, malesuada mi
+                    sed. Nibh est sit lobortis id semper.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nec risus feugiat lectus risus sed
+                    ullamcorper. sed. Nibh est sit lobortis id semper.</p>
+                <a href="#" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="quality-image">
+                <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?w=500&h=400&fit=crop"
+                    alt="Doctor with patient">
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-box">
+                <h2>Subscribe To Our Newsletter</h2>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-col footer-about">
+                <h3>E-sheba</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nec risus feugiat lectus risus sed
+                    ullamcorper. Auctor semper fermentum</p>
+                <p>volutpat integer vel. In rhoncus elementum nunc, malesuada mi sed. Nibh est sit lobortis id semper.
+                </p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col footer-links">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Our Mission</a></li>
+                    <li><a href="#">Our Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-address">
+                <h3>Address</h3>
+                <div class="map-placeholder">
+                    <img src="https://api.mapbox.com/styles/v1/mapbox/streets-v11/static/-122.4194,37.7749,12,0/300x200?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6ImNpejY4NXVycTA2emYycXBndHRqcmZ3N3gifQ.rJcFIG214AriISLbB6B5aw"
+                        alt="Map">
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 All Right Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
